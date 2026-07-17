@@ -1,1 +1,6 @@
-print("Hello World")
+"""Docstring"""
+def main():
+    """Docstring"""
+    print("Hello Git")
+
+main()
